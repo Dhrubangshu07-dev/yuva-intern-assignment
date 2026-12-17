@@ -4,36 +4,12 @@
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Dhrubangshu Saha's developer portfolio">
 <title>Dhrubangshu Saha | Portfolio</title>
-<style>
-:root{--navy:#102a43;--blue:#176b87;--orange:#ef8354;--ink:#243047;--muted:#62748a;--line:#dce6ef}
-*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;line-height:1.65;color:var(--ink);background:#f4f7fb}
-header{background:linear-gradient(135deg,var(--navy),var(--blue));color:white;text-align:center;padding:58px 7%}
-header h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.2}header p{color:#e2edf3;margin-top:8px}
-.hero{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:22px}
-.hero a{color:white;text-decoration:none;border:1px solid #b8d6e2;border-radius:7px;padding:8px 14px}
-nav{position:sticky;top:0;z-index:5;background:white;border-bottom:1px solid var(--line);padding:13px;text-align:center}
-nav a{color:var(--navy);text-decoration:none;font-weight:bold;margin:0 9px;font-size:.9rem}
-main{max-width:1080px;margin:30px auto;padding:0 18px}
-section{background:white;border:1px solid #e7edf3;border-radius:12px;padding:28px;margin-bottom:20px;scroll-margin-top:75px;box-shadow:0 5px 18px #102a430b}
-h2{color:var(--navy);margin-bottom:15px}h3{color:var(--navy);margin-bottom:6px}
-.muted,.meta{color:var(--muted);font-size:.92rem}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:15px}
-.card{border:1px solid var(--line);border-radius:10px;padding:18px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none}.chips li{background:#eaf3f7;color:#174b63;padding:6px 11px;border-radius:20px;font-size:.9rem}
-.timeline{display:grid;gap:18px}.timeline article{border-left:3px solid var(--orange);padding-left:16px}
-ul.details{padding-left:20px;margin-top:8px}ul.details li{margin:5px 0}
-.edu{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.edu+.edu{border-top:1px solid var(--line);padding-top:14px;margin-top:14px}
-a{overflow-wrap:anywhere}form{display:grid;gap:12px;max-width:650px;margin-top:18px}
-label{font-weight:bold}input,textarea{width:100%;padding:11px;border:1px solid #b9c8d6;border-radius:7px;font:inherit}
-button{background:var(--orange);color:white;border:0;padding:12px 18px;border-radius:7px;font-weight:bold;cursor:pointer}
-footer{text-align:center;background:var(--navy);color:white;padding:22px}
-@media(max-width:650px){nav a{display:inline-block;margin:5px 6px}section{padding:21px 17px}.edu{display:block}}
-</style></head>
+<link rel="stylesheet" href="Dhrubangshu_Saha_Portfolio.css"></head>
 <body>
-<header><p>COMPUTER SCIENCE &amp; ENGINEERING · CYBER SECURITY</p><h1>Dhrubangshu Saha</h1>
-<p>Web Developer · Full-Stack Development Enthusiast · CSE Student</p>
-<div class="hero"><a href="mailto:sahadhrubo07@gmail.com">Email</a><a href="https://github.com/Dhrubangshu07-dev" target="_blank" rel="noopener">GitHub</a><a href="https://linkedin.com/in/dhrubangshu-saha-713322354" target="_blank" rel="noopener">LinkedIn</a></div></header>
-<nav aria-label="Main navigation"><a href="#about">About</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a></nav>
+<header><p class="eyebrow">COMPUTER SCIENCE &amp; ENGINEERING · CYBER SECURITY</p><h1>Dhrubangshu Saha</h1>
+<p class="tagline">Web Developer · Full-Stack Development Enthusiast · CSE Student</p>
+<div class="hero-links"><a href="mailto:sahadhrubo07@gmail.com">Email</a><a href="https://github.com/Dhrubangshu07-dev" target="_blank" rel="noopener">GitHub</a><a href="https://linkedin.com/in/dhrubangshu-saha-713322354" target="_blank" rel="noopener">LinkedIn</a></div></header>
+<nav aria-label="Main navigation"><div class="nav-container"><a href="#about">About</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a></div></nav>
 <main>
 <section id="about"><h2>Professional Summary</h2><p>I am a Computer Science and Engineering (Cyber Security) student at Adamas University with hands-on experience in frontend and full-stack web development. I work with React.js, JavaScript, C++, Python, SQL, Node.js and REST APIs, and have experience creating responsive interfaces, reusable components and practical web application features. I enjoy solving problems, learning new technologies and collaborating on development projects.</p></section>
 <section id="skills"><h2>Technical Skills</h2><div class="grid">
@@ -41,18 +17,18 @@ footer{text-align:center;background:var(--navy);color:white;padding:22px}
 <div class="card"><h3>Frontend</h3><ul class="chips"><li>HTML</li><li>CSS</li><li>React.js</li><li>Responsive Web Design</li></ul></div>
 <div class="card"><h3>Backend</h3><ul class="chips"><li>Node.js</li><li>REST APIs</li></ul></div>
 <div class="card"><h3>Tools &amp; Concepts</h3><ul class="chips"><li>Git</li><li>GitHub</li><li>VS Code</li><li>Microsoft Office</li><li>Data Structures</li><li>Algorithms</li><li>System Design</li><li>Component Architecture</li><li>Debugging</li><li>Testing</li></ul></div></div></section>
-<section id="education"><h2>Education</h2><div class="edu"><div><h3>Adamas University</h3><p>B.Tech in Computer Science and Engineering (Cyber Security)</p><p class="meta">2024–2028</p></div><p><strong>SGPA: 8.7</strong><br><span class="muted">3rd Semester</span></p></div>
+<section id="education"><h2>Education</h2><div class="edu"><div><h3>Adamas University</h3><p>B.Tech in Computer Science and Engineering (Cyber Security)</p><p class="meta">2024–2028</p></div><p class="edu-score"><strong>SGPA: 8.7</strong><br><span class="muted">3rd Semester</span></p></div>
 <div class="edu"><div><h3>Birla High School (CBSE)</h3><p>Class XII: 77.4% &nbsp; | &nbsp; Class X: 88.8%</p></div></div></section>
 <section id="experience"><h2>Experience &amp; Training</h2><div class="timeline"><article><h3>Web Development Intern — InAmigos Foundation</h3><p class="meta">Remote · July 2026 – Present</p><ul class="details"><li>Developed and maintained responsive, mobile-first web interfaces using HTML, CSS, JavaScript and React.js.</li><li>Collaborated with cross-functional teams to design, develop, test and deploy website features.</li><li>Worked on debugging, code reviews, UI enhancements and improvements to usability and responsiveness.</li><li>Used Git and GitHub for version control and collaborative development workflows.</li></ul></article>
 <article><h3>Technical Workshops &amp; Job Simulations</h3><ul class="details"><li>Cyber Security Workshop — Thetechunique Academy (2025).</li><li>AI Tools and ChatGPT Workshop — be10x (2026).</li><li>ICDMAI 2025 Pre-conference Workshop — Data Management, Analytics and Innovation.</li><li>Forage Job Simulations.</li></ul></article></div></section>
 <section id="projects"><h2>Selected Projects</h2><div class="grid">
-<article class="card"><h3>Nagrik Setu</h3><p class="meta">React.js · JavaScript · GeoJSON · REST APIs · Git</p><p>Developed a civic technology web portal with interactive mapping, request-tracking workflows and responsive user interfaces. Implemented GeoJSON-based geospatial visualization features and optimized accessibility across devices.</p></article>
-<article class="card"><h3>InAmigos Platform</h3><p class="meta">React.js · JavaScript · Component Architecture · Responsive Design</p><p>Developed AI-enabled web modules focused on user engagement and scalable component-based architecture. Implemented responsive UI features and frontend performance improvements.</p></article>
-<article class="card"><h3>Food Delivery Application</h3><p class="meta">React.js · JavaScript · REST APIs · State Management</p><p>Built a web application supporting order workflows, cart management and dynamic user interactions, with REST API integration and responsive interfaces.</p></article>
-<article class="card"><h3>Fretwork, Chintown</h3><p class="meta">C · C++ · Data Structures · Algorithms</p><p>Implemented algorithm-focused programming solutions, reusable modules, debugging workflows and performance optimizations using C and C++.</p></article>
+<article class="card project-card"><h3>Nagrik Setu</h3><p class="meta">React.js · JavaScript · GeoJSON · REST APIs · Git</p><p>Developed a civic technology web portal with interactive mapping, request-tracking workflows and responsive user interfaces. Implemented GeoJSON-based geospatial visualization features and optimized accessibility across devices.</p></article>
+<article class="card project-card"><h3>InAmigos Platform</h3><p class="meta">React.js · JavaScript · Component Architecture · Responsive Design</p><p>Developed AI-enabled web modules focused on user engagement and scalable component-based architecture. Implemented responsive UI features and frontend performance improvements.</p></article>
+<article class="card project-card"><h3>Food Delivery Application</h3><p class="meta">React.js · JavaScript · REST APIs · State Management</p><p>Built a web application supporting order workflows, cart management and dynamic user interactions, with REST API integration and responsive interfaces.</p></article>
+<article class="card project-card"><h3>Fretwork, Chintown</h3><p class="meta">C · C++ · Data Structures · Algorithms</p><p>Implemented algorithm-focused programming solutions, reusable modules, debugging workflows and performance optimizations using C and C++.</p></article>
 </div></section>
 <section id="certifications"><h2>Certifications &amp; Workshops</h2><div class="grid">
 <div class="card"><h3>Cyber Security Workshop</h3><p>Thetechunique Academy · 2025</p></div><div class="card"><h3>AI Tools and ChatGPT Workshop</h3><p>be10x · 2026</p></div><div class="card"><h3>ICDMAI 2025 Pre-conference Workshop</h3><p>Data Management, Analytics and Innovation</p></div><div class="card"><h3>Forage Job Simulations</h3><p>Virtual job simulation experience</p></div></div></section>
-<section id="contact"><h2>Contact</h2><p>Kolkata, West Bengal</p><p>Phone: +91 9330717538</p><p>Email: <a href="mailto:sahadhrubo07@gmail.com">sahadhrubo07@gmail.com</a></p><p>LinkedIn: <a href="https://linkedin.com/in/dhrubangshu-saha-713322354">linkedin.com/in/dhrubangshu-saha-713322354</a></p><p>GitHub: <a href="https://github.com/Dhrubangshu07-dev">github.com/Dhrubangshu07-dev</a></p>
-<form action="mailto:sahadhrubo07@gmail.com" method="post" enctype="text/plain"><div><label for="name">Name</label><input id="name" name="Name" type="text" placeholder="Your name" required></div><div><label for="email">Email</label><input id="email" name="Email" type="email" placeholder="Your email" required></div><div><label for="message">Message</label><textarea id="message" name="Message" rows="5" placeholder="Write your message" required></textarea></div><button type="submit">Send Message</button></form><p class="meta">The form opens your default email application; it is not connected to a server.</p></section>
+<section id="contact"><h2>Contact</h2><div class="contact-layout"><div class="contact-info"><p>Kolkata, West Bengal</p><p>Phone: +91 9330717538</p><p>Email: <a href="mailto:sahadhrubo07@gmail.com">sahadhrubo07@gmail.com</a></p><p>LinkedIn: <a href="https://linkedin.com/in/dhrubangshu-saha-713322354">linkedin.com/in/dhrubangshu-saha-713322354</a></p><p>GitHub: <a href="https://github.com/Dhrubangshu07-dev">github.com/Dhrubangshu07-dev</a></p></div>
+<form action="mailto:sahadhrubo07@gmail.com" method="post" enctype="text/plain"><div><label for="name">Name</label><input id="name" name="Name" type="text" placeholder="Your name" required></div><div><label for="email">Email</label><input id="email" name="Email" type="email" placeholder="Your email" required></div><div><label for="message">Message</label><textarea id="message" name="Message" rows="5" placeholder="Write your message" required></textarea></div><button type="submit">Send Message</button><p class="meta form-note">The form opens your default email application; it is not connected to a server.</p></form></div></section>
 </main><footer>© 2026 Dhrubangshu Saha · Personal Portfolio</footer></body></html>
