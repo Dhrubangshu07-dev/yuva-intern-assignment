@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A simple student portfolio website showcasing skills and projects.">
+  <title>My Portfolio | Student Developer</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Arial, sans-serif; line-height: 1.6; color: #243047; background: #f4f7fb; }
+    header { background: #102a43; color: white; padding: 28px 8%; text-align: center; }
+    header h1 { font-size: 2.2rem; margin-bottom: 6px; }
+    nav { background: #173f5f; padding: 12px; text-align: center; position: sticky; top: 0; }
+    nav a { color: white; text-decoration: none; margin: 0 14px; font-weight: bold; }
+    nav a:hover { color: #ffd166; }
+    main { max-width: 1050px; margin: 28px auto; padding: 0 20px; }
+    section { background: white; margin-bottom: 22px; padding: 28px; border-radius: 12px; box-shadow: 0 5px 18px #102a4310; }
+    h2 { color: #102a43; margin-bottom: 14px; }
+    .about { display: flex; gap: 24px; align-items: center; flex-wrap: wrap; }
+    .profile { width: 130px; height: 130px; border-radius: 50%; object-fit: cover; background: #d9e8f5; }
+    .skills { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; }
+    .skills li { background: #e8f1f8; color: #173f5f; padding: 8px 14px; border-radius: 20px; }
+    .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; }
+    .project-card { border: 1px solid #dce6ef; border-radius: 10px; overflow: hidden; }
+    .project-card img { width: 100%; height: 130px; object-fit: cover; display: block; }
+    .project-card div { padding: 16px; }
+    .project-card h3 { margin-bottom: 7px; color: #173f5f; }
+    form { display: grid; gap: 12px; max-width: 600px; }
+    label { font-weight: bold; }
+    input, textarea { width: 100%; padding: 11px; border: 1px solid #b9c8d6; border-radius: 7px; font: inherit; }
+    button { background: #ef8354; color: white; border: 0; padding: 12px 20px; border-radius: 7px; font-weight: bold; cursor: pointer; }
+    button:hover { background: #d96b3c; }
+    footer { background: #102a43; color: white; text-align: center; padding: 20px; }
+    @media (max-width: 600px) { nav a { display: inline-block; margin: 5px 8px; } header h1 { font-size: 1.7rem; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Dhrubangshu Saha</h1>
+    <p>Computer Science Student | Aspiring Web Developer</p>
+  </header>
+
+  <nav aria-label="Main navigation">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="about">
+        <img class="profile" src="https://placehold.co/260x260/d9e8f5/173f5f?text=Profile" alt="Placeholder profile image">
+        <p>Hello! I am a Computer Science student interested in building useful, accessible and responsive websites. I enjoy learning HTML, CSS and JavaScript, solving problems, and turning ideas into simple digital experiences. This portfolio introduces my skills and selected practice projects.</p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>My Skills</h2>
+      <ul class="skills">
+        <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Python</li><li>Responsive Design</li><li>Problem Solving</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>My Projects</h2>
+      <div class="projects">
+        <article class="project-card">
+          <img src="https://placehold.co/600x300/173f5f/ffffff?text=MediPulse" alt="MediPulse appointment booking project preview">
+          <div><h3>MediPulse</h3><p>A healthcare appointment booking interface concept connecting patients with doctors.</p></div>
+        </article>
+        <article class="project-card">
+          <img src="https://placehold.co/600x300/3a7ca5/ffffff?text=SlotPulse" alt="SlotPulse booking project preview">
+          <div><h3>SlotPulse</h3><p>A service-slot and walk-in queue booking concept for local businesses.</p></div>
+        </article>
+        <article class="project-card">
+          <img src="https://placehold.co/600x300/ef8354/ffffff?text=Web+Portfolio" alt="Personal portfolio project preview">
+          <div><h3>Personal Portfolio</h3><p>A responsive multi-section webpage created with HTML and CSS fundamentals.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <p>Have a question or collaboration idea? Send me a message.</p><br>
+      <form action="#" method="post">
+        <div><label for="name">Name</label><input type="text" id="name" name="name" placeholder="Enter your name" required></div>
+        <div><label for="email">Email</label><input type="email" id="email" name="email" placeholder="Enter your email" required></div>
+        <div><label for="message">Message</label><textarea id="message" name="message" rows="5" placeholder="Write your message" required></textarea></div>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer><p>&copy; 2026 Dhrubangshu Saha. Built with HTML and CSS.</p></footer>
+</body>
+</html>
