@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="540" viewBox="0 0 800 540" fill="none">
+  <defs>
+    <linearGradient id="background" x1="62" y1="18" x2="716" y2="517" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#182637"/>
+      <stop offset="1" stop-color="#101722"/>
+    </linearGradient>
+    <linearGradient id="dishA" x1="132" y1="173" x2="286" y2="316" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F3C887"/>
+      <stop offset="1" stop-color="#C87952"/>
+    </linearGradient>
+    <linearGradient id="dishB" x1="347" y1="173" x2="501" y2="316" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B9DDAE"/>
+      <stop offset="1" stop-color="#4F8972"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="540" fill="url(#background)"/>
+  <rect x="45" y="36" width="710" height="468" rx="12" fill="#111A25" stroke="#344558"/>
+  <path d="M57 36h686a12 12 0 0 1 12 12v42H45V48a12 12 0 0 1 12-12Z" fill="#1E2D3E"/>
+  <circle cx="72" cy="63" r="5" fill="#72E0C1"/>
+  <text x="91" y="68" fill="#F4F6FA" font-family="Arial,sans-serif" font-size="14" font-weight="700">Good food, your way</text>
+  <rect x="493" y="51" width="156" height="24" rx="12" fill="#121B26" stroke="#38495B"/>
+  <circle cx="509" cy="63" r="4" fill="#72E0C1"/>
+  <text x="520" y="67" fill="#B5C2CF" font-family="Arial,sans-serif" font-size="9">DELIVERING TO KOLKATA</text>
+  <rect x="665" y="50" width="68" height="26" rx="4" fill="#72E0C1"/>
+  <text x="679" y="67" fill="#101722" font-family="Arial,sans-serif" font-size="10" font-weight="700">YOUR CART</text>
+  <text x="77" y="128" fill="#9AA8B8" font-family="Arial,sans-serif" font-size="10" letter-spacing="1.6">FRESH PICKS FOR YOU</text>
+  <text x="77" y="160" fill="#F4F6FA" font-family="Arial,sans-serif" font-size="24" font-weight="700">Popular today</text>
+  <rect x="77" y="185" width="205" height="255" rx="8" fill="#182534" stroke="#334355"/>
+  <rect x="77" y="185" width="205" height="142" rx="8" fill="url(#dishA)"/>
+  <circle cx="180" cy="254" r="54" fill="#FFF2D8" fill-opacity=".9"/>
+  <circle cx="180" cy="254" r="42" fill="#C64F36"/>
+  <path d="M150 248c14-24 47-24 60 0-5 20-20 29-34 28-15-1-24-11-26-28Z" fill="#E8AE54"/>
+  <circle cx="165" cy="243" r="5" fill="#72A866"/><circle cx="188" cy="263" r="5" fill="#72A866"/><circle cx="202" cy="242" r="4" fill="#F5D277"/>
+  <text x="94" y="356" fill="#F4F6FA" font-family="Arial,sans-serif" font-size="14" font-weight="700">House special bowl</text>
+  <text x="94" y="377" fill="#9AA8B8" font-family="Arial,sans-serif" font-size="10">Fresh · Made to order</text>
+  <text x="94" y="414" fill="#72E0C1" font-family="Arial,sans-serif" font-size="15" font-weight="700">₹ 249</text>
+  <rect x="230" y="397" width="34" height="28" rx="4" fill="#243748"/>
+  <path d="M241 411h12m-6-6v12" stroke="#72E0C1" stroke-width="2" stroke-linecap="round"/>
+  <rect x="298" y="185" width="205" height="255" rx="8" fill="#182534" stroke="#334355"/>
+  <rect x="298" y="185" width="205" height="142" rx="8" fill="url(#dishB)"/>
+  <circle cx="401" cy="254" r="54" fill="#EFF3D6" fill-opacity=".92"/>
+  <circle cx="401" cy="254" r="42" fill="#D7A847"/>
+  <path d="M370 251c18-21 46-18 61 2-10 17-28 25-43 20-12-4-17-10-18-22Z" fill="#F3E2A0"/>
+  <circle cx="389" cy="242" r="5" fill="#588C57"/><circle cx="414" cy="264" r="5" fill="#A64F3A"/><circle cx="425" cy="242" r="4" fill="#588C57"/>
+  <text x="315" y="356" fill="#F4F6FA" font-family="Arial,sans-serif" font-size="14" font-weight="700">Garden fresh plate</text>
+  <text x="315" y="377" fill="#9AA8B8" font-family="Arial,sans-serif" font-size="10">Light · Locally sourced</text>
+  <text x="315" y="414" fill="#72E0C1" font-family="Arial,sans-serif" font-size="15" font-weight="700">₹ 189</text>
+  <rect x="451" y="397" width="34" height="28" rx="4" fill="#243748"/>
+  <path d="M462 411h12m-6-6v12" stroke="#72E0C1" stroke-width="2" stroke-linecap="round"/>
+  <rect x="519" y="185" width="205" height="255" rx="8" fill="#182534" stroke="#334355"/>
+  <rect x="519" y="185" width="205" height="142" rx="8" fill="#977B9D"/>
+  <circle cx="622" cy="254" r="54" fill="#F6D3AB" fill-opacity=".92"/>
+  <circle cx="622" cy="254" r="42" fill="#6F4456"/>
+  <path d="M591 247c18-22 47-17 62 4-10 16-28 24-43 19-12-4-17-11-19-23Z" fill="#E8B662"/>
+  <circle cx="610" cy="241" r="5" fill="#72A866"/><circle cx="635" cy="261" r="5" fill="#D75D42"/><circle cx="646" cy="243" r="4" fill="#F5D277"/>
+  <text x="536" y="356" fill="#F4F6FA" font-family="Arial,sans-serif" font-size="14" font-weight="700">Comfort food box</text>
+  <text x="536" y="377" fill="#9AA8B8" font-family="Arial,sans-serif" font-size="10">Popular · Customer pick</text>
+  <text x="536" y="414" fill="#72E0C1" font-family="Arial,sans-serif" font-size="15" font-weight="700">₹ 219</text>
+  <rect x="672" y="397" width="34" height="28" rx="4" fill="#243748"/>
+  <path d="M683 411h12m-6-6v12" stroke="#72E0C1" stroke-width="2" stroke-linecap="round"/>
+  <text x="77" y="473" fill="#9AA8B8" font-family="Arial,sans-serif" font-size="9">ILLUSTRATIVE MENU PREVIEW</text>
+</svg>

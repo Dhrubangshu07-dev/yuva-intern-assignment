@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="540" viewBox="0 0 800 540" fill="none">
+  <defs>
+    <linearGradient id="background" x1="65" y1="0" x2="724" y2="540" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#172536"/>
+      <stop offset="1" stop-color="#0D131D"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0v32" stroke="#8CA8FF" stroke-opacity=".11"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="540" fill="url(#background)"/>
+  <rect x="33" y="32" width="734" height="476" rx="12" fill="#111A26" stroke="#334355"/>
+  <path d="M45 32h710a12 12 0 0 1 12 12v45H33V44a12 12 0 0 1 12-12Z" fill="#1B2939"/>
+  <circle cx="57" cy="59" r="5" fill="#72E0C1"/>
+  <text x="77" y="63" fill="#F4F6FA" font-family="Arial,sans-serif" font-size="15" font-weight="700">Nagrik Setu</text>
+  <rect x="584" y="48" width="142" height="22" rx="11" fill="#243647"/>
+  <circle cx="601" cy="59" r="4" fill="#72E0C1"/>
+  <text x="612" y="63" fill="#B5C2CF" font-family="Arial,sans-serif" font-size="10">SERVICE STATUS: ACTIVE</text>
+  <rect x="49" y="105" width="195" height="384" rx="6" fill="#141F2C" stroke="#2B3B4D"/>
+  <text x="68" y="136" fill="#9AA8B8" font-family="Arial,sans-serif" font-size="10" letter-spacing="1.5">CITIZEN DASHBOARD</text>
+  <rect x="65" y="157" width="163" height="41" rx="5" fill="#1C3040"/>
+  <circle cx="82" cy="177" r="5" fill="#72E0C1"/>
+  <text x="96" y="181" fill="#F4F6FA" font-family="Arial,sans-serif" font-size="12">Overview</text>
+  <text x="96" y="230" fill="#9AA8B8" font-family="Arial,sans-serif" font-size="12">My requests</text>
+  <text x="96" y="274" fill="#9AA8B8" font-family="Arial,sans-serif" font-size="12">Local services</text>
+  <text x="96" y="318" fill="#9AA8B8" font-family="Arial,sans-serif" font-size="12">Community map</text>
+  <circle cx="81" cy="226" r="4" stroke="#9AA8B8"/>
+  <circle cx="81" cy="270" r="4" stroke="#9AA8B8"/>
+  <path d="M77 317h8m-4-4v8" stroke="#9AA8B8"/>
+  <text x="68" y="380" fill="#9AA8B8" font-family="Arial,sans-serif" font-size="10" letter-spacing="1.2">RECENT ACTIVITY</text>
+  <circle cx="80" cy="410" r="5" fill="#72E0C1" fill-opacity=".7"/>
+  <path d="M80 420v24" stroke="#344557"/>
+  <circle cx="80" cy="457" r="5" fill="#8CA8FF" fill-opacity=".7"/>
+  <rect x="266" y="105" width="483" height="384" rx="6" fill="#172333" stroke="#2B3B4D"/>
+  <rect x="266" y="105" width="483" height="384" rx="6" fill="url(#grid)"/>
+  <path d="m276 254 62-18 54 22 51-38 50 17 42-32 58 27 61-10 45 39" stroke="#65758A" stroke-opacity=".55" stroke-width="2"/>
+  <path d="m275 335 59-21 56 33 51-47 49 15 42-29 63 18 54-16 88 47" stroke="#65758A" stroke-opacity=".45" stroke-width="2"/>
+  <path d="m330 110 12 71-22 52 28 51-18 57 33 68-15 76" stroke="#65758A" stroke-opacity=".4" stroke-width="2"/>
+  <path d="m492 106-19 57 25 46-17 45 33 55-17 61 24 68" stroke="#65758A" stroke-opacity=".4" stroke-width="2"/>
+  <path d="m660 108-22 48 30 55-18 49 31 52-14 56 29 60" stroke="#65758A" stroke-opacity=".4" stroke-width="2"/>
+  <path d="M365 330c39-62 73-36 104-64s63-15 89-58 58-19 92-50" stroke="#72E0C1" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 9"/>
+  <g fill="#101722" stroke="#72E0C1" stroke-width="3">
+    <circle cx="365" cy="330" r="11"/><circle cx="469" cy="266" r="11"/><circle cx="558" cy="208" r="11"/><circle cx="650" cy="158" r="11"/>
+  </g>
+  <g fill="#72E0C1">
+    <circle cx="365" cy="330" r="3"/><circle cx="469" cy="266" r="3"/><circle cx="558" cy="208" r="3"/><circle cx="650" cy="158" r="3"/>
+  </g>
+  <rect x="286" y="124" width="145" height="47" rx="5" fill="#101722" stroke="#36485A"/>
+  <text x="300" y="143" fill="#9AA8B8" font-family="Arial,sans-serif" font-size="9">OPEN REQUESTS</text>
+  <text x="300" y="161" fill="#F4F6FA" font-family="Arial,sans-serif" font-size="15" font-weight="700">12 in your area</text>
+</svg>

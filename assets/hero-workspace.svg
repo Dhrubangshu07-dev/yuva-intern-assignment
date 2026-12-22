@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="650" viewBox="0 0 900 650" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="140" y1="60" x2="780" y2="610" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#172435"/>
+      <stop offset="1" stop-color="#0D131D"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="235" y1="115" x2="760" y2="510" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1A2939"/>
+      <stop offset="1" stop-color="#101722"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="550" y1="260" x2="740" y2="410" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#72E0C1"/>
+      <stop offset="1" stop-color="#8CA8FF"/>
+    </linearGradient>
+    <filter id="shadow" x="48" y="45" width="810" height="590" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="25"/>
+    </filter>
+  </defs>
+  <ellipse cx="451" cy="540" rx="320" ry="48" fill="#000" fill-opacity=".4" filter="url(#shadow)"/>
+  <rect x="98" y="85" width="704" height="442" rx="18" fill="url(#bg)" stroke="#314254"/>
+  <path d="M116 85h668a18 18 0 0 1 18 18v38H98v-38a18 18 0 0 1 18-18Z" fill="#1C2A3A"/>
+  <circle cx="124" cy="113" r="5" fill="#72E0C1"/>
+  <circle cx="143" cy="113" r="5" fill="#8CA8FF" fill-opacity=".8"/>
+  <circle cx="162" cy="113" r="5" fill="#9AA8B8" fill-opacity=".55"/>
+  <rect x="204" y="103" width="220" height="20" rx="10" fill="#0F1823"/>
+  <rect x="121" y="165" width="209" height="328" rx="8" fill="#0C131C" stroke="#29394A"/>
+  <text x="146" y="200" fill="#9AA8B8" font-family="monospace" font-size="12">portfolio.js</text>
+  <text x="145" y="244" fill="#8CA8FF" font-family="monospace" font-size="14">const</text>
+  <text x="194" y="244" fill="#F4F6FA" font-family="monospace" font-size="14">build = () =&gt; {</text>
+  <text x="162" y="281" fill="#72E0C1" font-family="monospace" font-size="13">design</text>
+  <text x="214" y="281" fill="#9AA8B8" font-family="monospace" font-size="13">: thoughtful,</text>
+  <text x="162" y="313" fill="#72E0C1" font-family="monospace" font-size="13">responsive</text>
+  <text x="239" y="313" fill="#9AA8B8" font-family="monospace" font-size="13">: true,</text>
+  <text x="162" y="345" fill="#72E0C1" font-family="monospace" font-size="13">accessible</text>
+  <text x="238" y="345" fill="#9AA8B8" font-family="monospace" font-size="13">: always</text>
+  <text x="145" y="381" fill="#F4F6FA" font-family="monospace" font-size="14">}</text>
+  <rect x="354" y="165" width="422" height="328" rx="8" fill="url(#screen)" stroke="#29394A"/>
+  <rect x="379" y="190" width="372" height="25" rx="4" fill="#1C2A3A"/>
+  <circle cx="394" cy="202" r="3" fill="#72E0C1"/>
+  <rect x="410" y="199" width="74" height="6" rx="3" fill="#9AA8B8" fill-opacity=".45"/>
+  <rect x="644" y="198" width="36" height="8" rx="4" fill="#9AA8B8" fill-opacity=".25"/>
+  <rect x="690" y="195" width="49" height="14" rx="3" fill="#72E0C1"/>
+  <text x="400" y="263" fill="#9AA8B8" font-family="monospace" font-size="10">HELLO, I'M DHRUBANGSHU</text>
+  <rect x="400" y="284" width="202" height="18" rx="4" fill="#F4F6FA"/>
+  <rect x="400" y="313" width="153" height="18" rx="4" fill="url(#accent)"/>
+  <rect x="400" y="351" width="216" height="7" rx="3.5" fill="#9AA8B8" fill-opacity=".5"/>
+  <rect x="400" y="367" width="188" height="7" rx="3.5" fill="#9AA8B8" fill-opacity=".3"/>
+  <rect x="400" y="405" width="90" height="30" rx="3" fill="#72E0C1"/>
+  <rect x="502" y="405" width="82" height="30" rx="3" stroke="#9AA8B8" stroke-opacity=".5"/>
+  <path d="M290 528h320l35 34H256l34-34Z" fill="#283748" stroke="#3B4D60"/>
+  <path d="M350 536h200l-12 12H362l-12-12Z" fill="#1B2837"/>
+  <circle cx="734" cy="477" r="49" fill="#72E0C1" fill-opacity=".08"/>
+  <circle cx="734" cy="477" r="33" stroke="#72E0C1" stroke-opacity=".48"/>
+  <path d="m721 478 9 9 19-21" stroke="#72E0C1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

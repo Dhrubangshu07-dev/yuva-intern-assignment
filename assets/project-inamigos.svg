@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="540" viewBox="0 0 800 540" fill="none">
+  <defs>
+    <linearGradient id="canvas" x1="49" y1="45" x2="727" y2="514" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1A2939"/>
+      <stop offset="1" stop-color="#101722"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="455" y1="189" x2="609" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#72E0C1"/>
+      <stop offset="1" stop-color="#8CA8FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="540" fill="#0D131D"/>
+  <rect x="49" y="40" width="702" height="460" rx="12" fill="url(#canvas)" stroke="#334355"/>
+  <path d="M61 40h678a12 12 0 0 1 12 12v39H49V52a12 12 0 0 1 12-12Z" fill="#202F40"/>
+  <circle cx="74" cy="65" r="5" fill="#72E0C1"/>
+  <circle cx="92" cy="65" r="5" fill="#8CA8FF" fill-opacity=".8"/>
+  <circle cx="110" cy="65" r="5" fill="#9AA8B8" fill-opacity=".6"/>
+  <rect x="276" y="57" width="245" height="16" rx="8" fill="#121B26"/>
+  <rect x="67" y="107" width="182" height="375" rx="6" fill="#121B26"/>
+  <text x="89" y="141" fill="#F4F6FA" font-family="Arial,sans-serif" font-size="14" font-weight="700">InAmigos</text>
+  <rect x="83" y="163" width="150" height="37" rx="5" fill="#213345"/>
+  <circle cx="101" cy="181" r="5" fill="#72E0C1"/>
+  <text x="117" y="185" fill="#F4F6FA" font-family="Arial,sans-serif" font-size="11">Workspace</text>
+  <text x="117" y="232" fill="#9AA8B8" font-family="Arial,sans-serif" font-size="11">Projects</text>
+  <text x="117" y="273" fill="#9AA8B8" font-family="Arial,sans-serif" font-size="11">Community</text>
+  <text x="117" y="314" fill="#9AA8B8" font-family="Arial,sans-serif" font-size="11">Resources</text>
+  <circle cx="100" cy="228" r="4" stroke="#9AA8B8"/>
+  <path d="M96 273h8m-4-4v8" stroke="#9AA8B8"/>
+  <rect x="269" y="107" width="463" height="375" rx="6" fill="#151F2B" stroke="#2B3B4D"/>
+  <text x="296" y="146" fill="#9AA8B8" font-family="Arial,sans-serif" font-size="10" letter-spacing="1.4">YOUR WORKSPACE</text>
+  <text x="296" y="178" fill="#F4F6FA" font-family="Arial,sans-serif" font-size="23" font-weight="700">Good morning</text>
+  <rect x="296" y="199" width="410" height="103" rx="7" fill="#1C2A39" stroke="#304254"/>
+  <circle cx="347" cy="250" r="27" fill="url(#glow)" fill-opacity=".22"/>
+  <path d="M340 252c0-7 5-12 12-12 6 0 11 5 11 12 0 6-5 11-11 11h-8l-7 6 2-9c-2-2-3-5-3-8Z" stroke="#72E0C1" stroke-width="2"/>
+  <text x="391" y="236" fill="#F4F6FA" font-family="Arial,sans-serif" font-size="13" font-weight="700">AI assistant</text>
+  <text x="391" y="257" fill="#9AA8B8" font-family="Arial,sans-serif" font-size="10">Explore ideas and find helpful resources.</text>
+  <rect x="391" y="273" width="92" height="17" rx="8" fill="#72E0C1"/>
+  <text x="405" y="285" fill="#101722" font-family="Arial,sans-serif" font-size="8" font-weight="700">START A CHAT</text>
+  <text x="296" y="337" fill="#F4F6FA" font-family="Arial,sans-serif" font-size="12" font-weight="700">Quick links</text>
+  <rect x="296" y="353" width="126" height="105" rx="6" fill="#1B2938" stroke="#2E4051"/>
+  <rect x="436" y="353" width="126" height="105" rx="6" fill="#1B2938" stroke="#2E4051"/>
+  <rect x="576" y="353" width="130" height="105" rx="6" fill="#1B2938" stroke="#2E4051"/>
+  <circle cx="318" cy="378" r="8" fill="#72E0C1" fill-opacity=".75"/>
+  <circle cx="458" cy="378" r="8" fill="#8CA8FF" fill-opacity=".75"/>
+  <circle cx="598" cy="378" r="8" fill="#D9A878" fill-opacity=".8"/>
+  <rect x="312" y="401" width="75" height="6" rx="3" fill="#F4F6FA" fill-opacity=".82"/>
+  <rect x="312" y="416" width="92" height="5" rx="2.5" fill="#9AA8B8" fill-opacity=".45"/>
+  <rect x="452" y="401" width="80" height="6" rx="3" fill="#F4F6FA" fill-opacity=".82"/>
+  <rect x="452" y="416" width="94" height="5" rx="2.5" fill="#9AA8B8" fill-opacity=".45"/>
+  <rect x="592" y="401" width="85" height="6" rx="3" fill="#F4F6FA" fill-opacity=".82"/>
+  <rect x="592" y="416" width="95" height="5" rx="2.5" fill="#9AA8B8" fill-opacity=".45"/>
+</svg>

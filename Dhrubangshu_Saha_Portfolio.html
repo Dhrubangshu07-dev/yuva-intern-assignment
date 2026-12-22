@@ -1,34 +1,318 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Dhrubangshu Saha's developer portfolio">
-<title>Dhrubangshu Saha | Portfolio</title>
-<link rel="stylesheet" href="Dhrubangshu_Saha_Portfolio.css"></head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dhrubangshu Saha — Computer Science student and web developer portfolio">
+  <meta name="theme-color" content="#080d16">
+  <title>Dhrubangshu Saha | Developer Portfolio</title>
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem("portfolio-theme") === "light") {
+          document.documentElement.classList.add("light-mode");
+        }
+      } catch (error) {
+        console.warn("Theme preference could not be read from storage.", error);
+      }
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Dhrubangshu_Saha_Portfolio.css">
+</head>
 <body>
-<header><p class="eyebrow">COMPUTER SCIENCE &amp; ENGINEERING · CYBER SECURITY</p><h1>Dhrubangshu Saha</h1>
-<p class="tagline">Web Developer · Full-Stack Development Enthusiast · CSE Student</p>
-<div class="hero-links"><a href="mailto:sahadhrubo07@gmail.com">Email</a><a href="https://github.com/Dhrubangshu07-dev" target="_blank" rel="noopener">GitHub</a><a href="https://linkedin.com/in/dhrubangshu-saha-713322354" target="_blank" rel="noopener">LinkedIn</a></div></header>
-<nav aria-label="Main navigation"><div class="nav-container"><a href="#about">About</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a></div></nav>
-<main>
-<section id="about"><h2>Professional Summary</h2><p>I am a Computer Science and Engineering (Cyber Security) student at Adamas University with hands-on experience in frontend and full-stack web development. I work with React.js, JavaScript, C++, Python, SQL, Node.js and REST APIs, and have experience creating responsive interfaces, reusable components and practical web application features. I enjoy solving problems, learning new technologies and collaborating on development projects.</p></section>
-<section id="skills"><h2>Technical Skills</h2><div class="grid">
-<div class="card"><h3>Programming Languages</h3><ul class="chips"><li>C</li><li>C++</li><li>Python</li><li>SQL</li><li>JavaScript</li></ul></div>
-<div class="card"><h3>Frontend</h3><ul class="chips"><li>HTML</li><li>CSS</li><li>React.js</li><li>Responsive Web Design</li></ul></div>
-<div class="card"><h3>Backend</h3><ul class="chips"><li>Node.js</li><li>REST APIs</li></ul></div>
-<div class="card"><h3>Tools &amp; Concepts</h3><ul class="chips"><li>Git</li><li>GitHub</li><li>VS Code</li><li>Microsoft Office</li><li>Data Structures</li><li>Algorithms</li><li>System Design</li><li>Component Architecture</li><li>Debugging</li><li>Testing</li></ul></div></div></section>
-<section id="education"><h2>Education</h2><div class="edu"><div><h3>Adamas University</h3><p>B.Tech in Computer Science and Engineering (Cyber Security)</p><p class="meta">2024–2028</p></div><p class="edu-score"><strong>SGPA: 8.7</strong><br><span class="muted">3rd Semester</span></p></div>
-<div class="edu"><div><h3>Birla High School (CBSE)</h3><p>Class XII: 77.4% &nbsp; | &nbsp; Class X: 88.8%</p></div></div></section>
-<section id="experience"><h2>Experience &amp; Training</h2><div class="timeline"><article><h3>Web Development Intern — InAmigos Foundation</h3><p class="meta">Remote · July 2026 – Present</p><ul class="details"><li>Developed and maintained responsive, mobile-first web interfaces using HTML, CSS, JavaScript and React.js.</li><li>Collaborated with cross-functional teams to design, develop, test and deploy website features.</li><li>Worked on debugging, code reviews, UI enhancements and improvements to usability and responsiveness.</li><li>Used Git and GitHub for version control and collaborative development workflows.</li></ul></article>
-<article><h3>Technical Workshops &amp; Job Simulations</h3><ul class="details"><li>Cyber Security Workshop — Thetechunique Academy (2025).</li><li>AI Tools and ChatGPT Workshop — be10x (2026).</li><li>ICDMAI 2025 Pre-conference Workshop — Data Management, Analytics and Innovation.</li><li>Forage Job Simulations.</li></ul></article></div></section>
-<section id="projects"><h2>Selected Projects</h2><div class="grid">
-<article class="card project-card"><h3>Nagrik Setu</h3><p class="meta">React.js · JavaScript · GeoJSON · REST APIs · Git</p><p>Developed a civic technology web portal with interactive mapping, request-tracking workflows and responsive user interfaces. Implemented GeoJSON-based geospatial visualization features and optimized accessibility across devices.</p></article>
-<article class="card project-card"><h3>InAmigos Platform</h3><p class="meta">React.js · JavaScript · Component Architecture · Responsive Design</p><p>Developed AI-enabled web modules focused on user engagement and scalable component-based architecture. Implemented responsive UI features and frontend performance improvements.</p></article>
-<article class="card project-card"><h3>Food Delivery Application</h3><p class="meta">React.js · JavaScript · REST APIs · State Management</p><p>Built a web application supporting order workflows, cart management and dynamic user interactions, with REST API integration and responsive interfaces.</p></article>
-<article class="card project-card"><h3>Fretwork, Chintown</h3><p class="meta">C · C++ · Data Structures · Algorithms</p><p>Implemented algorithm-focused programming solutions, reusable modules, debugging workflows and performance optimizations using C and C++.</p></article>
-</div></section>
-<section id="certifications"><h2>Certifications &amp; Workshops</h2><div class="grid">
-<div class="card"><h3>Cyber Security Workshop</h3><p>Thetechunique Academy · 2025</p></div><div class="card"><h3>AI Tools and ChatGPT Workshop</h3><p>be10x · 2026</p></div><div class="card"><h3>ICDMAI 2025 Pre-conference Workshop</h3><p>Data Management, Analytics and Innovation</p></div><div class="card"><h3>Forage Job Simulations</h3><p>Virtual job simulation experience</p></div></div></section>
-<section id="contact"><h2>Contact</h2><div class="contact-layout"><div class="contact-info"><p>Kolkata, West Bengal</p><p>Phone: +91 9330717538</p><p>Email: <a href="mailto:sahadhrubo07@gmail.com">sahadhrubo07@gmail.com</a></p><p>LinkedIn: <a href="https://linkedin.com/in/dhrubangshu-saha-713322354">linkedin.com/in/dhrubangshu-saha-713322354</a></p><p>GitHub: <a href="https://github.com/Dhrubangshu07-dev">github.com/Dhrubangshu07-dev</a></p></div>
-<form action="mailto:sahadhrubo07@gmail.com" method="post" enctype="text/plain"><div><label for="name">Name</label><input id="name" name="Name" type="text" placeholder="Your name" required></div><div><label for="email">Email</label><input id="email" name="Email" type="email" placeholder="Your email" required></div><div><label for="message">Message</label><textarea id="message" name="Message" rows="5" placeholder="Write your message" required></textarea></div><button type="submit">Send Message</button><p class="meta form-note">The form opens your default email application; it is not connected to a server.</p></form></div></section>
-</main><footer>© 2026 Dhrubangshu Saha · Personal Portfolio</footer></body></html>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-shell">
+      <a class="monogram" href="#top" aria-label="Dhrubangshu Saha, back to top">DS<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <button id="atmosphere-toggle" class="atmosphere-toggle" type="button" aria-label="Enable ambient lighting" aria-pressed="false">
+        <span aria-hidden="true">◈</span><span class="atmosphere-label">Atmosphere</span>
+      </button>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="false">
+        <span class="theme-icon" aria-hidden="true">◐</span>
+      </button>
+    </div>
+  </nav>
+
+  <header id="top" class="hero">
+    <div class="hero-grid" aria-hidden="true"></div>
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="hero-shell">
+      <div class="hero-content">
+        <p class="availability reveal-item"><span></span> Available for internship opportunities</p>
+        <p class="hero-kicker reveal-item">Hello, I'm</p>
+        <h1 class="hero-title" aria-label="Dhrubangshu Saha">
+          <span class="title-mask"><span class="title-line">Dhrubangshu</span></span>
+          <span class="title-mask"><span class="title-line title-accent">Saha.</span></span>
+        </h1>
+        <p class="hero-headline reveal-item">Computer Science Student | Web Developer | Full-Stack Development Enthusiast</p>
+        <p class="hero-location reveal-item">Kolkata, India</p>
+        <p class="hero-intro reveal-item">I build thoughtful, responsive digital experiences across frontend and full-stack development — from interactive maps to scalable component systems.</p>
+        <div class="hero-actions reveal-item">
+          <a class="button button-primary" href="#projects">View projects <span aria-hidden="true">↘</span></a>
+          <a class="button button-secondary" href="#contact">Contact me <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="hero-socials reveal-item" aria-label="Social links">
+          <a href="https://github.com/Dhrubangshu07-dev" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://linkedin.com/in/dhrubangshu-saha-713322354" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        </div>
+      </div>
+      <div class="hero-visual" role="img" aria-label="Abstract 3D ribbon and faceted core responding to navigation, projects, theme and scroll">
+        <canvas id="hero-canvas" class="hero-canvas" aria-hidden="true"></canvas>
+        <div class="scene-hud scene-hud-top" aria-hidden="true"><span id="scene-focus-label">[FOCUS / HERO]</span></div>
+        <div class="scene-hud scene-hud-bottom" aria-hidden="true"><span id="scene-flow-label">[FLOW / 00%]</span></div>
+        <div class="hero-scene-fallback" aria-hidden="true">
+          <svg viewBox="0 0 440 440" focusable="false">
+            <defs>
+              <linearGradient id="scene-stroke" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="var(--accent)"/>
+                <stop offset="1" stop-color="var(--accent-2)"/>
+              </linearGradient>
+            </defs>
+            <circle class="scene-orbit scene-orbit-a" cx="220" cy="220" r="152"/>
+            <circle class="scene-orbit scene-orbit-b" cx="220" cy="220" r="112"/>
+            <path class="scene-ribbon" d="M92 218 C104 84 299 94 344 183 S272 354 157 320 147 139 278 131 359 277 226 307 87 213 167 119 326 166 293 278"/>
+            <path class="scene-core" d="m220 157 57 33v65l-57 33-57-33v-65z"/>
+            <text x="220" y="226" text-anchor="middle">DS</text>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </header>
+  <figure class="profile-frame" aria-label="Dhrubangshu Saha profile portrait">
+    <img src="assets/dhrubangshu-profile.jpeg" alt="Dhrubangshu Saha" fetchpriority="high" width="900" height="650">
+  </figure>
+
+  <main id="main-content">
+    <section id="about" class="section about-section">
+      <div class="section-heading reveal-heading">
+        <p class="section-index">01 / ABOUT</p>
+        <h2>Building useful things for the <span>web.</span></h2>
+      </div>
+      <div class="about-layout">
+        <p class="about-lead reveal-item">I’m a Computer Science and Engineering (Cyber Security) student at Adamas University.</p>
+        <div class="about-copy reveal-item">
+          <p>I work with React.js, JavaScript, C++, Python, SQL, Node.js and REST APIs, and have hands-on experience creating responsive interfaces, reusable components and practical web application features.</p>
+          <p>I enjoy solving problems, learning new technologies and collaborating on development projects.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section skills-section">
+      <div class="section-heading reveal-heading">
+        <p class="section-index">02 / SKILLS</p>
+        <h2>Tools across the <span>stack.</span></h2>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-category"><p class="skill-number">01</p><h3>Programming</h3><ul><li>C</li><li>C++</li><li>Python</li><li>SQL</li><li>JavaScript</li></ul></article>
+        <article class="skill-category"><p class="skill-number">02</p><h3>Frontend</h3><ul><li>HTML</li><li>CSS</li><li>React.js</li><li>Responsive design</li></ul></article>
+        <article class="skill-category"><p class="skill-number">03</p><h3>Backend</h3><ul><li>Node.js</li><li>REST APIs</li></ul></article>
+        <article class="skill-category"><p class="skill-number">04</p><h3>Tools &amp; methods</h3><ul><li>Git</li><li>GitHub</li><li>VS Code</li><li>Microsoft Office</li></ul></article>
+        <article class="skill-category"><p class="skill-number">05</p><h3>Databases</h3><ul><li>SQL</li></ul></article>
+        <article class="skill-category"><p class="skill-number">06</p><h3>Core concepts</h3><ul><li>Data structures</li><li>Algorithms</li><li>System design</li><li>Component architecture</li><li>Debugging</li><li>Testing</li></ul></article>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <div class="section-heading reveal-heading">
+        <p class="section-index">03 / EXPERIENCE</p>
+        <h2>Learning by <span>building.</span></h2>
+      </div>
+      <div class="experience-layout">
+        <div class="timeline-line" aria-hidden="true"><span></span></div>
+        <article class="timeline-entry reveal-item">
+          <time>Jul 2026 — Present</time>
+          <div>
+            <p class="entry-type">Internship · Remote</p>
+            <h3>Web Development Intern</h3>
+            <p class="entry-org">InAmigos Foundation</p>
+            <ul>
+              <li>Developed and maintained responsive, mobile-first interfaces using HTML, CSS, JavaScript and React.js.</li>
+              <li>Collaborated with cross-functional teams to design, develop, test and deploy website features.</li>
+              <li>Worked on debugging, code reviews, UI enhancements and usability improvements.</li>
+              <li>Used Git and GitHub for collaborative version-control workflows.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="timeline-entry reveal-item">
+          <time>2025 — 2026</time>
+          <div>
+            <p class="entry-type">Workshops &amp; simulations</p>
+            <h3>Technical Learning</h3>
+            <p class="entry-org">Thetechunique Academy · be10x · ICDMAI · Forage</p>
+            <ul>
+              <li>Cyber Security Workshop — Thetechunique Academy (2025).</li>
+              <li>AI Tools and ChatGPT Workshop — be10x (2026).</li>
+              <li>ICDMAI 2025 Pre-conference Workshop — Data Management, Analytics and Innovation.</li>
+              <li>Forage Job Simulations.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects-section">
+      <div class="section-heading reveal-heading">
+        <p class="section-index">04 / PROJECTS</p>
+        <h2>Selected <span>work.</span></h2>
+      </div>
+      <div class="projects-list">
+        <article class="project-card reveal-item" data-project="medipulse" tabindex="0">
+          <div class="project-visual project-placeholder" role="img" aria-label="MediPulse project preview placeholder">
+            <span class="placeholder-mark">MP</span>
+            <span class="visual-caption">HEALTHCARE TECHNOLOGY · PROJECT</span>
+          </div>
+          <div class="project-info">
+            <p class="project-number">01</p>
+            <h3>MediPulse</h3>
+            <p>A healthcare-focused project entry. Verified implementation details and public project links will be added when available.</p>
+          </div>
+        </article>
+        <article class="project-card reveal-item" data-project="nagrik-setu" tabindex="0">
+          <div class="project-visual">
+            <img src="assets/project-nagrik-setu.svg" alt="Illustrated civic portal map interface with request markers" loading="lazy" decoding="async" width="800" height="540">
+            <span class="visual-caption">CIVIC TECHNOLOGY · MAP UI</span>
+          </div>
+          <div class="project-info">
+            <p class="project-number">02</p>
+            <h3>Nagrik Setu</h3>
+            <p>A civic technology web portal with interactive mapping, request-tracking workflows and responsive user interfaces. It uses GeoJSON-based geospatial visualization and is designed for accessibility across devices.</p>
+            <ul class="project-tags"><li>React.js</li><li>JavaScript</li><li>GeoJSON</li><li>REST APIs</li><li>Git</li></ul>
+          </div>
+        </article>
+        <article class="project-card project-reverse reveal-item" data-project="inamigos" tabindex="0">
+          <div class="project-visual">
+            <img src="assets/project-inamigos.svg" alt="Illustrated responsive platform dashboard and AI assistant panel" loading="lazy" decoding="async" width="800" height="540">
+            <span class="visual-caption">PLATFORM · COMPONENT UI</span>
+          </div>
+          <div class="project-info">
+            <p class="project-number">03</p>
+            <h3>InAmigos Platform</h3>
+            <p>An AI-enabled web platform focused on user engagement and scalable component-based architecture, with responsive interface features and frontend performance improvements.</p>
+            <ul class="project-tags"><li>React.js</li><li>JavaScript</li><li>Component Architecture</li><li>Responsive Design</li></ul>
+          </div>
+        </article>
+        <article class="project-card reveal-item" data-project="food-delivery" tabindex="0">
+          <div class="project-visual">
+            <img src="assets/project-food-delivery.svg" alt="Illustrated food ordering application with menu cards and cart" loading="lazy" decoding="async" width="800" height="540">
+            <span class="visual-caption">FOOD ORDERING · MOBILE UI</span>
+          </div>
+          <div class="project-info">
+            <p class="project-number">04</p>
+            <h3>Food Delivery Application</h3>
+            <p>A web application supporting order workflows, cart management and dynamic user interactions, with REST API integration and responsive interfaces.</p>
+            <ul class="project-tags"><li>React.js</li><li>JavaScript</li><li>REST APIs</li><li>State Management</li></ul>
+          </div>
+        </article>
+        <article class="project-card project-reverse reveal-item" data-project="fretwork" tabindex="0">
+          <div class="project-visual">
+            <img src="assets/project-fretwork.svg" alt="Illustrated C and C++ code editor showing algorithm work" loading="lazy" decoding="async" width="800" height="540">
+            <span class="visual-caption">C / C++ · ALGORITHM WORK</span>
+          </div>
+          <div class="project-info">
+            <p class="project-number">05</p>
+            <h3>Fretwork, Chintown</h3>
+            <p>Algorithm-focused programming solutions using reusable modules, debugging workflows and performance optimizations in C and C++.</p>
+            <ul class="project-tags"><li>C</li><li>C++</li><li>Data Structures</li><li>Algorithms</li></ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="education" class="section education-section">
+      <div class="section-heading reveal-heading">
+        <p class="section-index">05 / EDUCATION</p>
+        <h2>Academic <span>foundation.</span></h2>
+      </div>
+      <div class="education-grid">
+        <article class="education-card reveal-item">
+          <p class="education-year">2024 — 2028</p>
+          <h3>Adamas University</h3>
+          <p>B.Tech in Computer Science and Engineering (Cyber Security)</p>
+          <p class="education-score"><strong>8.7</strong><span>SGPA · 3rd Semester</span></p>
+        </article>
+        <article class="education-card reveal-item">
+          <p class="education-year">CBSE</p>
+          <h3>Birla High School</h3>
+          <div class="school-scores"><p><strong>77.4%</strong><span>Class XII</span></p><p><strong>88.8%</strong><span>Class X</span></p></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="certifications" class="section">
+      <div class="section-heading reveal-heading">
+        <p class="section-index">06 / CERTIFICATIONS</p>
+        <h2>Continuous <span>learning.</span></h2>
+      </div>
+      <div class="certifications-grid">
+        <article class="cert-card"><p>2025</p><h3>Cyber Security Workshop</h3><span>Thetechunique Academy</span></article>
+        <article class="cert-card"><p>2026</p><h3>AI Tools and ChatGPT Workshop</h3><span>be10x</span></article>
+        <article class="cert-card"><p>2025</p><h3>ICDMAI 2025 Pre-conference Workshop</h3><span>Data Management, Analytics and Innovation</span></article>
+        <article class="cert-card"><p>Virtual</p><h3>Forage Job Simulations</h3><span>Job simulation experience</span></article>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="section-heading reveal-heading">
+        <p class="section-index">07 / CONTACT</p>
+        <h2>Let’s make something <span>matter.</span></h2>
+      </div>
+      <div class="contact-layout">
+        <div class="contact-details reveal-item">
+          <p class="contact-lead">Have an opportunity, project or idea?</p>
+          <div class="contact-row">
+            <span>Email</span>
+            <div class="contact-email">
+              <a href="mailto:sahadhrubo07@gmail.com">sahadhrubo07@gmail.com</a>
+              <button id="copy-email" class="copy-email" type="button">Copy</button>
+              <span id="email-copy-status" class="email-copy-status" aria-live="polite"></span>
+            </div>
+          </div>
+          <div class="contact-row"><span>Phone</span><a href="tel:+919330717538">+91 9330717538</a></div>
+          <div class="contact-row"><span>Location</span><p>Kolkata, West Bengal</p></div>
+          <div class="contact-row"><span>Links</span><p><a href="https://linkedin.com/in/dhrubangshu-saha-713322354" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><br><a href="https://github.com/Dhrubangshu07-dev" target="_blank" rel="noopener noreferrer">GitHub ↗</a></p></div>
+        </div>
+        <form id="contact-form" class="contact-form reveal-item" action="mailto:sahadhrubo07@gmail.com" method="post" enctype="text/plain" novalidate>
+          <div id="form-error-summary" class="form-error-summary" role="alert" tabindex="-1" aria-labelledby="error-summary-title" hidden>
+            <h3 id="error-summary-title">Please check the following fields</h3>
+            <ul id="error-summary-list"></ul>
+          </div>
+          <div class="form-field"><label for="name">Name</label><input id="name" name="Name" type="text" autocomplete="name" placeholder="Your name" aria-describedby="name-error" required><p class="field-error" id="name-error" role="alert"></p></div>
+          <div class="form-field"><label for="email">Email</label><input id="email" name="Email" type="email" autocomplete="email" placeholder="you@example.com" aria-describedby="email-error" required><p class="field-error" id="email-error" role="alert"></p></div>
+          <div class="form-field"><label for="message">Message</label><textarea id="message" name="Message" rows="5" placeholder="Tell me about the opportunity" aria-describedby="message-error" required></textarea><p class="field-error" id="message-error" role="alert"></p></div>
+          <button class="button button-primary form-submit" type="submit">Open email app <span aria-hidden="true">↗</span></button>
+          <p class="form-note">This form opens your default email application. It does not send or store messages online.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="footer-mark" href="#top">DS<span>.</span></a>
+    <p>© 2026 Dhrubangshu Saha</p>
+    <a class="back-to-top" id="back-to-top" href="#top" aria-label="Back to top">
+      <svg class="progress-ring" viewBox="0 0 48 48" aria-hidden="true">
+        <circle class="progress-ring-track" cx="24" cy="24" r="21"/>
+        <circle class="progress-ring-value" cx="24" cy="24" r="21"/>
+      </svg>
+      <span aria-hidden="true">↑</span>
+    </a>
+  </footer>
+
+  <script src="Dhrubangshu_Saha.js" type="module"></script>
+</body>
+</html>
