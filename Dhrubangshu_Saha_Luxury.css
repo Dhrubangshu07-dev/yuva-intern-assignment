@@ -789,7 +789,9 @@ img, canvas, video { max-width: 100%; display: block; }
    ======================================== */
 .skills-domains {
   display: grid;
-  gap: var(--space-2xl);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: var(--space-2xl);
+  row-gap: var(--space-3xl);
 }
 
 .skill-domain {
@@ -858,6 +860,12 @@ img, canvas, video { max-width: 100%; display: block; }
   opacity: 0.6;
 }
 .skill-pill.primary .proficiency { opacity: 1; }
+
+@media (max-width: 900px) {
+  .skills-domains {
+    grid-template-columns: 1fr;
+  }
+}
 
 /* ========================================
    EXPERIENCE — timeline
