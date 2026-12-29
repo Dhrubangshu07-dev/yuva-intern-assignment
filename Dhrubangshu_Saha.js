@@ -51,6 +51,10 @@ document.addEventListener("DOMContentLoaded", async () => {
   let revealFallbackTimer;
   let scrollScheduled = false;
   let scrollUiTicker;
+  let refreshFrame = 0;
+  let deferredStarted = false;
+  let deferredTimer = 0;
+  let deferredIdleId = 0;
   const pointerMotionCleanups = [];
   let lastHudFocusKey = "";
   let lastHudFlowValue = -1;
@@ -157,23 +161,29 @@ document.addEventListener("DOMContentLoaded", async () => {
   }, { passive: true });
 
   function updateScrollUI() {
+    // Batch all layout reads before any DOM mutations to prevent forced reflows.
     const scrollY = window.scrollY;
+    const viewportHeight = window.innerHeight;
+    const maxScroll = Math.max(1, root.scrollHeight - viewportHeight);
+    const shouldReadTimeline = Boolean(experienceLayout && timelineProgress && !gsapTimelineDriven);
+    const timelineRect = shouldReadTimeline ? experienceLayout.getBoundingClientRect() : null;
+
     const now = performance.now();
     const elapsed = Math.max(1, now - lastScrollTime);
     state.scrollVelocity = Math.max(-2200, Math.min(2200, ((scrollY - lastScrollY) / elapsed) * 1000));
     lastScrollY = scrollY;
     lastScrollTime = now;
 
+    const progress = Math.min(1, Math.max(0, scrollY / maxScroll));
+    const timeline = timelineRect
+      ? Math.min(1, Math.max(0, (viewportHeight * 0.72 - timelineRect.top) / Math.max(1, timelineRect.height)))
+      : 0;
+
+    // Apply all DOM writes together.
     nav?.classList.toggle("scrolled", scrollY > 24);
     backToTop?.classList.toggle("visible", scrollY > 600);
-    const maxScroll = Math.max(1, root.scrollHeight - window.innerHeight);
-    const progress = Math.min(1, Math.max(0, scrollY / maxScroll));
     if (progressRing) progressRing.style.strokeDashoffset = String(131.95 * (1 - progress));
-
-    if (experienceLayout && timelineProgress && !gsapTimelineDriven) {
-      const rect = experienceLayout.getBoundingClientRect();
-      const anchor = window.innerHeight * 0.72;
-      const timeline = Math.min(1, Math.max(0, (anchor - rect.top) / Math.max(1, rect.height)));
+    if (timelineRect && timelineProgress) {
       timelineProgress.style.setProperty("--timeline-progress", String(timeline));
     }
     scrollScheduled = false;
@@ -194,7 +204,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     }
   }
 
-  updateScrollUI();
+  requestAnimationFrame(updateScrollUI);
   window.addEventListener("scroll", onScroll, { passive: true });
 
   if ("IntersectionObserver" in window) {
@@ -215,9 +225,12 @@ document.addEventListener("DOMContentLoaded", async () => {
 
   function startRevealMotion() {
     const revealItems = [...document.querySelectorAll(".section .reveal-item, .section .skill-category")];
-    revealItems.forEach((item) => {
+    const indices = revealItems.map((item) => {
       const siblings = item.parentElement ? [...item.parentElement.children] : [item];
-      item.style.setProperty("--reveal-index", String(Math.min(siblings.indexOf(item), 5)));
+      return String(Math.min(siblings.indexOf(item), 5));
+    });
+    revealItems.forEach((item, index) => {
+      item.style.setProperty("--reveal-index", indices[index]);
     });
 
     if (state.reducedMotion || saveData || !("IntersectionObserver" in window)) {
@@ -485,11 +498,31 @@ document.addEventListener("DOMContentLoaded", async () => {
     });
   }
 
+  function scheduleScrollTriggerRefresh() {
+    if (!ScrollTrigger || refreshFrame) return;
+    refreshFrame = requestAnimationFrame(() => {
+      refreshFrame = 0;
+      ScrollTrigger?.refresh();
+    });
+  }
+
   function setupGSAP(includeHero = true) {
     clearPointerMotion();
     gsapContext?.revert();
     gsapTimelineDriven = false;
     if (!gsap || !ScrollTrigger || state.reducedMotion) return;
+
+    // Collect DOM targets up front so ScrollTrigger creation doesn't interleave queries and writes.
+    const headings = gsap.utils.toArray(".section-heading");
+    const hero = document.querySelector(".hero");
+    const cards = gsap.utils.toArray(".project-card").map((card) => ({
+      card,
+      visual: card.querySelector(".project-visual")
+    }));
+    const entries = gsap.utils.toArray(".timeline-entry").map((entry) => ({
+      entry,
+      content: entry.querySelector("div")
+    }));
 
     gsapContext = gsap.context(() => {
       if (includeHero) {
@@ -508,7 +541,7 @@ document.addEventListener("DOMContentLoaded", async () => {
         gsap.set(state, { sceneProgress: 1 });
       }
 
-      gsap.utils.toArray(".section-heading").forEach((heading) => {
+      headings.forEach((heading) => {
         gsap.fromTo(heading,
           { y: 18, opacity: 0, "--heading-line": 0 },
           {
@@ -522,7 +555,6 @@ document.addEventListener("DOMContentLoaded", async () => {
         );
       });
 
-      const hero = document.querySelector(".hero");
       if (hero) {
         gsap.to(".hero-grid", {
           yPercent: 16,
@@ -531,24 +563,21 @@ document.addEventListener("DOMContentLoaded", async () => {
         });
       }
 
-      gsap.utils.toArray(".project-card").forEach((card) => {
-        const visual = card.querySelector(".project-visual");
-        if (visual) {
-          gsap.fromTo(visual,
-            { yPercent: 3, scale: 0.92, clipPath: "inset(10% 3% 10% 3%)" },
-            {
-              yPercent: -2,
-              scale: 1,
-              clipPath: "inset(0% 0% 0% 0%)",
-              ease: "none",
-              scrollTrigger: { trigger: card, start: "top 92%", end: "top 28%", scrub: 0.7 }
-            }
-          );
-        }
+      cards.forEach(({ card, visual }) => {
+        if (!visual) return;
+        gsap.fromTo(visual,
+          { yPercent: 3, scale: 0.92, clipPath: "inset(10% 3% 10% 3%)" },
+          {
+            yPercent: -2,
+            scale: 1,
+            clipPath: "inset(0% 0% 0% 0%)",
+            ease: "none",
+            scrollTrigger: { trigger: card, start: "top 92%", end: "top 28%", scrub: 0.7 }
+          }
+        );
       });
 
-      gsap.utils.toArray(".timeline-entry").forEach((entry) => {
-        const content = entry.querySelector("div");
+      entries.forEach(({ entry, content }) => {
         if (!content) return;
         gsap.fromTo(content,
           { y: 18, clipPath: "inset(0 0 14% 0)" },
@@ -580,7 +609,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       }
     }, body);
     setupProjectPointerMotion();
-    ScrollTrigger.refresh();
+    scheduleScrollTriggerRefresh();
   }
 
   function startLenis() {
@@ -595,23 +624,26 @@ document.addEventListener("DOMContentLoaded", async () => {
     gsap.ticker.lagSmoothing(0);
   }
 
-  try {
-    const [{ gsap: gsapModule }, scrollTriggerModule] = await Promise.all([
-      import("https://esm.sh/gsap@3.12.5"),
-      import("https://esm.sh/gsap@3.12.5/ScrollTrigger")
-    ]);
-    gsap = gsapModule;
-    ScrollTrigger = scrollTriggerModule.ScrollTrigger || scrollTriggerModule.default;
-    gsap.registerPlugin(ScrollTrigger);
-    setupGSAP();
-    if (document.readyState === "complete") ScrollTrigger.refresh();
-    else window.addEventListener("load", () => ScrollTrigger.refresh(), { once: true });
+  async function loadLenis() {
+    if (Lenis || state.reducedMotion || saveData) return;
     try {
       const lenisModule = await import("https://esm.sh/lenis@1.1.20");
       Lenis = lenisModule.default || lenisModule.Lenis;
       startLenis();
     } catch (error) {
       console.warn("Lenis could not be loaded; native browser scrolling remains enabled.", error);
+    }
+  }
+
+  try {
+    const { gsap: gsapModule, ScrollTrigger: scrollTriggerModule } = await import("./assets/vendor/gsap-bundle.min.js");
+    gsap = gsapModule;
+    ScrollTrigger = scrollTriggerModule;
+    gsap.registerPlugin(ScrollTrigger);
+    ScrollTrigger.config({ ignoreMobileResize: true });
+    setupGSAP();
+    if (document.readyState !== "complete") {
+      window.addEventListener("load", scheduleScrollTriggerRefresh, { once: true });
     }
   } catch (error) {
     console.warn("GSAP enhancements could not be loaded; CSS and native-scroll fallbacks remain active.", error);
@@ -639,6 +671,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     const fine = finePointer.matches;
 
     try {
+      const initialBounds = heroVisual.getBoundingClientRect();
       const scene = new three.Scene();
       scene.fog = new three.FogExp2(state.light ? 0xf4f7f9 : 0x080d16, 0.055);
       const camera = new three.PerspectiveCamera(34, 1, 0.1, 60);
@@ -783,13 +816,16 @@ document.addEventListener("DOMContentLoaded", async () => {
         contact: [0, -0.16]
       };
 
-      function resizeScene() {
-        if (destroyed) return;
-        const bounds = heroVisual.getBoundingClientRect();
+      function applySize(bounds) {
         if (!bounds.width || !bounds.height) return;
         renderer.setSize(bounds.width, bounds.height, false);
         camera.aspect = bounds.width / bounds.height;
         camera.updateProjectionMatrix();
+      }
+
+      function resizeScene() {
+        if (destroyed) return;
+        applySize(heroVisual.getBoundingClientRect());
       }
 
       function scheduleResize() {
@@ -961,7 +997,7 @@ document.addEventListener("DOMContentLoaded", async () => {
         if (sceneController?.destroy === destroy) sceneController = null;
       }
 
-      resizeScene();
+      applySize(initialBounds);
       if ("ResizeObserver" in window) {
         resizeObserver = new ResizeObserver(scheduleResize);
         resizeObserver.observe(heroVisual);
@@ -1008,7 +1044,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     try {
       if (!three) {
         if (!threeLoadPromise) {
-          threeLoadPromise = import("https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js");
+          threeLoadPromise = import("https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js");
         }
         three = await threeLoadPromise;
       }
@@ -1019,7 +1055,39 @@ document.addEventListener("DOMContentLoaded", async () => {
     }
   }
 
-  if (!state.reducedMotion && !saveData) await loadThreeScene();
+  function runDeferredEnhancements() {
+    if (deferredStarted || state.reducedMotion || saveData) return;
+    deferredStarted = true;
+    window.clearTimeout(deferredTimer);
+    if (deferredIdleId && "cancelIdleCallback" in window) {
+      window.cancelIdleCallback(deferredIdleId);
+      deferredIdleId = 0;
+    }
+    loadLenis();
+    loadThreeScene();
+  }
+
+  function scheduleDeferredEnhancements() {
+    if (state.reducedMotion || saveData) return;
+    const interactionEvents = ["pointerdown", "scroll", "keydown", "touchstart"];
+    const onInteract = () => {
+      interactionEvents.forEach((evt) => window.removeEventListener(evt, onInteract));
+      runDeferredEnhancements();
+    };
+    interactionEvents.forEach((evt) => window.addEventListener(evt, onInteract, { once: true, passive: true }));
+
+    const queueIdle = () => {
+      if ("requestIdleCallback" in window) {
+        deferredIdleId = window.requestIdleCallback(runDeferredEnhancements, { timeout: 2500 });
+      } else {
+        deferredTimer = window.setTimeout(runDeferredEnhancements, 1500);
+      }
+    };
+    if (document.readyState === "complete") queueIdle();
+    else window.addEventListener("load", queueIdle, { once: true });
+  }
+
+  scheduleDeferredEnhancements();
 
   function onReducedMotionChange(event) {
     state.reducedMotion = event.matches;
@@ -1045,7 +1113,8 @@ document.addEventListener("DOMContentLoaded", async () => {
 
     startRevealMotion();
     setupGSAP(false);
-    startLenis();
+    if (Lenis) startLenis();
+    else loadLenis();
     if (sceneController) sceneController.resume();
     else loadThreeScene();
   }
@@ -1062,6 +1131,9 @@ document.addEventListener("DOMContentLoaded", async () => {
     sectionObserver?.disconnect();
     revealObserver?.disconnect();
     window.clearTimeout(revealFallbackTimer);
+    window.clearTimeout(deferredTimer);
+    if (deferredIdleId && "cancelIdleCallback" in window) window.cancelIdleCallback(deferredIdleId);
+    if (refreshFrame) cancelAnimationFrame(refreshFrame);
     clearPointerMotion();
     gsapContext?.revert();
     if (lenisTicker && gsap?.ticker) gsap.ticker.remove(lenisTicker);
